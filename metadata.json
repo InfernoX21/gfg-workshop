@@ -1,0 +1,6 @@
+{
+  "name": "Computer Networking & Hardware Workshop",
+  "description": "An interactive, visual-first slide presentation website for a 1-hour workshop on computer networking and hardware systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
